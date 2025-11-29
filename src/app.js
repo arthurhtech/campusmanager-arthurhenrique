@@ -1,3 +1,3 @@
 function iniciarSistema() {
-   console.log("Sistema iniciando..." // Falta fechar o parêntese
+   console.log("Sistema iniciando...");
 }
